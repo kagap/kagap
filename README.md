@@ -1,9 +1,9 @@
 # [Data/Business Intelligence Analyst Portfolio](https://github.com/kagap)
 
 ## Introduction
-Welcome to my portfolio. I am a Data/Business Intelligence Analyst skilled in SQL, Python, Tableau, Power BI, Excel and BPMN. This repository is a compilation of the various projects I have worked on to sharpen my skills in data analysis, visualization and business processes modelling.
+Welcome to my portfolio. I am a Data/Business Intelligence Analyst skilled in SQL, Python, Power BI, Excel and BPMN. This repository is a compilation of the various projects I have worked on to sharpen my skills in data analysis, visualization and business processes modelling.
 
-The projects with rendered results (SQL case studies, Python notebooks, dashboards) are collected on my portfolio site, **[kagap.github.io](https://kagap.github.io/)**.
+The projects with rendered results (SQL case studies, Python notebooks, dashboards) are collected on my portfolio site, with search and filters: **[kagap.github.io](https://kagap.github.io/)**.
 
 ## Projects
 
@@ -25,15 +25,13 @@ The projects with rendered results (SQL case studies, Python notebooks, dashboar
 
 7. [python_study](https://github.com/kagap/python_study): Coursework notebooks from an Object-Oriented Python university course (classes, data structures, NumPy/Pandas exercises). In Polish.
 
-8. [Tableau Projects](https://github.com/kagap/tableau_project): Tableau dashboards built on real-world datasets (coffee caffeine content, global EV market share, NCAA basketball rosters).
+8. [Power BI Projects](https://github.com/kagap/powerbi): 53 Power BI projects on public data, for example city warming since 1850, meteorites, food recalls, refugees, house prices, the Premier League and Formula 1 (a Microsoft Fabric lakehouse). Most of the reports open straight from the portfolio site.
 
-9. [Power BI Projects](https://github.com/kagap/powerbi): Nine Power BI projects covering topics like cost of living, military spending, pizza sales, a Brazilian e-commerce marketplace, Steam games, time use by age, social media trends, Formula 1 and Harry Potter movies.
+9. [Kotlin_project](https://github.com/kagap/Kotlin_project): An Android coin-catching arcade game built in Kotlin, with local accounts and a leaderboard.
 
-10. [Kotlin_project](https://github.com/kagap/Kotlin_project): An Android coin-catching arcade game built in Kotlin, with local accounts and a leaderboard.
+10. [BPMN Projects](https://github.com/kagap/bpmn): Business process models built with BPMN. In Polish.
 
-11. [BPMN Projects](https://github.com/kagap/bpmn): Business process models built with BPMN. In Polish.
-
-12. [kagap.github.io](https://github.com/kagap/kagap.github.io): My portfolio site, with the SQL, Python, Power BI, Tableau and R pages and the rendered notebooks.
+11. [kagap.github.io](https://github.com/kagap/kagap.github.io): My portfolio site: the Power BI, SQL and Python projects on one page with search and filters, and the rendered notebooks.
 
 Feel free to check out each repository for a deeper understanding of each project.
 
