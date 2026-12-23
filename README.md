@@ -25,7 +25,7 @@ The projects with rendered results (SQL case studies, Python notebooks, dashboar
 
 7. [python_study](https://github.com/kagap/python_study): Coursework notebooks from an Object-Oriented Python university course (classes, data structures, NumPy/Pandas exercises). In Polish.
 
-8. [Power BI Projects](https://github.com/kagap/powerbi): 53 Power BI projects on public data, for example city warming since 1850, meteorites, food recalls, refugees, house prices, the Premier League and Formula 1 (a Microsoft Fabric lakehouse). Most of the reports open straight from the portfolio site.
+8. [Power BI Projects](https://github.com/kagap/powerbi): 59 Power BI projects on public data, for example US flight delays, fuel prices in Europe, city warming since 1850, meteorites, food recalls, refugees, house prices, the Premier League and Formula 1 (a Microsoft Fabric lakehouse). Most of the reports open straight from the portfolio site.
 
 9. [Kotlin_project](https://github.com/kagap/Kotlin_project): An Android coin-catching arcade game built in Kotlin, with local accounts and a leaderboard.
 
